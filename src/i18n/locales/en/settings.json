@@ -1,0 +1,133 @@
+{
+  "settings": {
+    "title": "Settings",
+    "appearance": "Appearance",
+    "language": "Language",
+    "account": "Account",
+    "editProfile": "Edit profile",
+    "changePassword": "Change password",
+    "notifications": "Notifications",
+    "about": "About",
+    "whatsNew": "What's new",
+    "support": "Help & support",
+    "demo": "Demo tools",
+    "logoutTitle": "Log out of Ana Taleb?",
+    "delete": "Delete account",
+    "deleteTitle": "Delete your account?",
+    "deleteBody": "Your profile, posts and messages will be wiped from this phone. This cannot be undone.",
+    "deleteConfirm": "Delete forever",
+    "deleted": "Account deleted. Bslema!",
+    "profileSaved": "Profile saved",
+    "complete": "complete",
+    "city": "City",
+    "bio": "Bio",
+    "needs": "What you need",
+    "currentPassword": "Current password",
+    "passwordChanged": "Password changed",
+    "notificationsIntro": "Choose what pings you. Saved on this phone.",
+    "notif": {
+      "nearby": "Posts nearby",
+      "nearbyHint": "New rides, food and rooms in your city.",
+      "replies": "Replies",
+      "repliesHint": "Comments and reactions on your posts.",
+      "messages": "Messages",
+      "messagesHint": "New chats and replies.",
+      "pfeDeadlines": "PFE deadlines",
+      "pfeDeadlinesHint": "Reminders before an offer closes.",
+      "moneyBudget": "Budget alerts",
+      "moneyBudgetHint": "When spending reaches 80% or 100% of a budget.",
+      "moneyLow": "Low balance",
+      "moneyLowHint": "When your balance falls below the low-balance threshold.",
+      "moneyTopUp": "Money received",
+      "moneyTopUpHint": "Allowances and parent top-ups."
+    },
+    "version": "Version {{version}}",
+    "checkUpdates": "Check for updates",
+    "upToDate": "You're up to date (v{{version}})"
+  },
+  "profileEdit": {
+    "bioPlaceholder": "Final-year engineer, always looking for a ride to Tunis…",
+    "bioHint": "At least 10 characters.",
+    "pfeLocked": "Final year only"
+  },
+  "support": {
+    "email": "Email us",
+    "formTitle": "Write to the team",
+    "subject": "Subject",
+    "message": "Message",
+    "messageTooShort": "Tell us a bit more (10 characters or more).",
+    "screenshot": "Screenshot",
+    "sent": "Sent! We'll get back to you soon.",
+    "reportProblem": "Report a problem",
+    "problemSubject": "Something is not working",
+    "faqTitle": "Frequent questions",
+    "topics": {
+      "account": "Account",
+      "verification": "Verification",
+      "post": "A post",
+      "bug": "Bug",
+      "other": "Other"
+    },
+    "faq": {
+      "verify": {
+        "q": "Why do I need to verify my student status?",
+        "a": "Ana Taleb is students only. Checking your card or certificate keeps strangers out, so rides, rooms and food stay safe."
+      },
+      "free": {
+        "q": "Is Ana Taleb free?",
+        "a": "Yes. Rides, food sharing, housing posts, study partners and the PFE hub are free for students."
+      },
+      "safety": {
+        "q": "How do I stay safe when meeting someone?",
+        "a": "Meet in public places, share your trip with a friend, and report any post that feels off. We review every report."
+      },
+      "data": {
+        "q": "Where is my data stored?",
+        "a": "In this prototype, everything stays on your phone. Nothing is sent to a server."
+      },
+      "delete": {
+        "q": "How do I delete my account?",
+        "a": "Settings, then Delete account. It wipes your data from this phone."
+      }
+    }
+  },
+  "changelog": [
+    {
+      "version": "0.5.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Full settings: edit profile, password, notifications",
+        "Help & support with FAQ and contact form",
+        "This what's new page"
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Five tabs: Home, Rent, AI, Study, PFE",
+        "Messages, notifications and public profiles",
+        "Safety tips and reporting"
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Create an account with email and password",
+        "Student verification with card or certificate",
+        "Light, dark and system themes"
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-22",
+      "notes": ["Mobile-only app, runs in Expo Go", "Demo data saved on the phone"]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-22",
+      "notes": ["First prototype and brand design system"]
+    }
+  ]
+}

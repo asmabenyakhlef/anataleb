@@ -1,0 +1,264 @@
+{
+  "money": {
+    "title": "Mon argent",
+    "settings": "Paramètres argent",
+    "settingsSaved": "Paramètres enregistrés",
+    "balance": "Solde disponible",
+    "low": "Solde bas",
+    "testNote": "TEST uniquement - aucun argent réel n'est déplacé",
+    "pill": {
+      "setup": "Configurer",
+      "a11y": "Solde {{amount}}",
+      "a11yHidden": "Solde masqué",
+      "hint": "Ouvre Mon argent. Appui long pour afficher ou masquer.",
+      "show": "Afficher le solde",
+      "hide": "Masquer le solde"
+    },
+    "addMoney": "Ajouter de l'argent",
+    "addExpense": "Ajouter une dépense",
+    "amount": "Montant (DT)",
+    "source": "Source",
+    "category": "Catégorie",
+    "merchant": "Commerçant",
+    "note": "Note",
+    "date": "Date",
+    "added": "Ajout de {{amount}} TEST",
+    "expenseAdded": "Dépense ajoutée : {{amount}}",
+    "budgetAlert": "Budget {{category}} atteint à {{percent}}%",
+    "safeToday": "À dépenser aujourd'hui : {{amount}}",
+    "lasts": "Argent pour {{n}} jours",
+    "lastsNone": "Pas encore de dépense",
+    "lastsUnknown": "Ajoute des transactions pour prévoir",
+    "sources": {
+      "allowance": "Allocation",
+      "parent": "Parent",
+      "manual": "Autre",
+      "payment": "Paiement carte"
+    },
+    "categories": {
+      "food": "Nourriture",
+      "transport": "Transport",
+      "rent_bills": "Loyer et factures",
+      "study": "Études",
+      "phone_internet": "Téléphone et internet",
+      "leisure": "Loisirs",
+      "health": "Santé",
+      "other": "Autre"
+    },
+    "cadence": { "weekly": "Hebdomadaire", "monthly": "Mensuel" },
+    "next": "Prochain : {{date}}",
+    "errors": {
+      "amount": "Saisis un montant valide",
+      "insufficient": "Solde insuffisant",
+      "notEnoughSaved": "Tu ne peux pas retirer plus que l'argent enregistré dans cet objectif"
+    },
+    "period": {
+      "week": "Semaine",
+      "month": "Mois",
+      "previous": "Période précédente",
+      "next": "Période suivante",
+      "backToNow": "Revenir à la période actuelle"
+    },
+    "summary": {
+      "income": "Entrées",
+      "expenses": "Dépenses",
+      "net": "Net",
+      "same": "Même niveau qu'à la période précédente",
+      "noCompare": "Pas de période précédente",
+      "up": "Dépenses en hausse de {{percent}}%",
+      "down": "Dépenses en baisse de {{percent}}%"
+    },
+    "charts": {
+      "perDay": "Dépenses par jour",
+      "perWeek": "Dépenses par semaine",
+      "average": "Moyenne quotidienne {{amount}}",
+      "noSpending": "Aucune dépense sur cette période",
+      "byCategory": "Par catégorie",
+      "spent": "dépensés",
+      "balance": "Évolution du solde",
+      "balanceSoon": "Plus de transactions sont nécessaires",
+      "today": "Aujourd'hui"
+    },
+    "merchants": {
+      "title": "Commerçants principaux",
+      "empty": "Aucun commerçant sur cette période",
+      "times": "{{n}} fois",
+      "biggest": "Plus grosse dépense"
+    },
+    "budget": {
+      "title": "Budget mensuel",
+      "ringA11y": "Dépensé {{spent}} sur {{limit}}",
+      "set": "Définir le budget",
+      "edit": "Modifier le budget",
+      "empty": "Aucun budget mensuel",
+      "total": "Budget total",
+      "perCategory": "Limites par catégorie",
+      "perCategoryHint": "Laisse une catégorie vide sans limite",
+      "limitFor": "Limite pour {{category}}",
+      "saved": "Budget enregistré",
+      "resets": "Il reste {{n}} jours à cette période"
+    },
+    "bills": {
+      "title": "Factures à venir",
+      "empty": "Aucune facture à venir",
+      "paid": "Marquer payée",
+      "marked": "{{label}} marquée comme payée"
+    },
+    "goals": {
+      "title": "Objectifs d'épargne",
+      "manage": "Gérer",
+      "empty": "Aucun objectif d'épargne",
+      "create": "Créer un objectif",
+      "free": "Disponible à épargner : {{amount}}",
+      "deadline": "Échéance : {{date}}",
+      "behind": "Épargne {{amount}} de plus par semaine",
+      "onTrack": "{{amount}} par semaine suffisent",
+      "nameRequired": "Donne un nom à l'objectif",
+      "created": "Objectif créé",
+      "deposited": "Versement de {{amount}}",
+      "withdrawn": "Retrait de {{amount}}",
+      "name": "Nom de l'objectif",
+      "namePlaceholder": "Exemple : nouvel ordinateur",
+      "target": "Objectif",
+      "deadlineLabel": "Échéance",
+      "noDeadline": "Sans échéance",
+      "deposit": "Verser",
+      "withdraw": "Retirer",
+      "new": "Nouvel objectif"
+    },
+    "tips": {
+      "title": "Conseils intelligents",
+      "none": "Tout va bien. Continue à suivre tes dépenses : les conseils apparaîtront.",
+      "saving": "Économie possible : {{amount}}",
+      "runs_out": {
+        "title": "Argent bientôt épuisé",
+        "body": "Au rythme actuel, l'argent pourrait être épuisé dans {{days}} jours.",
+        "action": "Fixer un budget"
+      },
+      "rent_due": {
+        "title": "Une facture arrive",
+        "body": "Tu as {{amount}} de factures avant la fin de cette période.",
+        "action": "Voir les factures"
+      },
+      "budget_over": {
+        "title": "Budget dépassé",
+        "body": "Les dépenses {{category}} dépassent ta limite.",
+        "action": "Modifier le budget"
+      },
+      "budget_near": {
+        "title": "Budget presque atteint",
+        "body": "{{category}} est à {{percent}}% de la limite.",
+        "action": "Modifier le budget"
+      },
+      "food_up": {
+        "title": "Dépenses alimentaires en hausse",
+        "body": "La nourriture coûte {{percent}}% de plus qu'avant.",
+        "action": "Trouver un repas gratuit"
+      },
+      "transport_rides": {
+        "title": "Utilise les trajets",
+        "body": "Tu as dépensé {{amount}} en transport récemment.",
+        "action": "Voir les trajets"
+      },
+      "fuel_share": {
+        "title": "Partage une voiture",
+        "body": "Utilise tes places libres et économise sur le carburant.",
+        "action": "Proposer un trajet"
+      },
+      "small_purchases": {
+        "title": "Les petits achats s'additionnent",
+        "body": "Plusieurs petits achats totalisent {{amount}}.",
+        "action": "Revoir les dépenses"
+      },
+      "study_share": {
+        "title": "Étudier moins cher",
+        "body": "Partage tes notes et tes séances avec un autre étudiant.",
+        "action": "Trouver un partenaire"
+      },
+      "goal_behind": {
+        "title": "Ton objectif demande attention",
+        "body": "Pour atteindre {{name}}, épargne {{weekly}} par semaine.",
+        "action": "Gérer l'objectif"
+      }
+    },
+    "askAI": "Demander à l'assistant budget",
+    "askAIQuestion": "Comment améliorer mon budget étudiant ?",
+    "tx": {
+      "title": "Transactions",
+      "search": "Rechercher une transaction",
+      "filter": { "all": "Tout", "income": "Entrées", "expense": "Dépenses" },
+      "empty": "Aucune transaction sur cette période",
+      "noMatch": "Aucune transaction correspondante",
+      "more": "Afficher {{n}} de plus",
+      "swipeHint": "Glisse vers la gauche pour supprimer ou touche pour modifier",
+      "deleted": "Transaction supprimée",
+      "undo": "Annuler",
+      "edit": "Modifier la transaction",
+      "saved": "Transaction enregistrée"
+    },
+    "parent": {
+      "title": "Vue parent",
+      "linkedShort": "Parent lié",
+      "cta": "Lier un parent",
+      "codeLabel": "CODE D'INVITATION PARENT",
+      "codeHint": "Lien TEST uniquement dans ce téléphone",
+      "linked": "Parent lié",
+      "none": "Aucun parent lié",
+      "unnamed": "Parent",
+      "active": "Actif",
+      "simulate": "TEST : simuler une recharge",
+      "toppedUp": "Recharge de {{amount}} de {{name}} (TEST)",
+      "allowance": "Allocation récurrente",
+      "allowanceSaved": "Allocation récurrente enregistrée",
+      "addAllowance": "Ajouter une allocation récurrente"
+    },
+    "pay": {
+      "action": "Payer",
+      "title": "Paiement simulé",
+      "balance": "Disponible : {{amount}}",
+      "where": "Choisir un commerçant",
+      "pickMerchant": "Choisis un commerçant",
+      "review": "Vérifier le paiement",
+      "youPay": "Tu paies",
+      "after": "Solde après : {{amount}}",
+      "confirm": "Confirmer le tap TEST",
+      "hold": "Garde près du lecteur simulé",
+      "holdHint": "Terminal {{terminal}}. Tap de démonstration.",
+      "paid": "Paiement TEST effectué",
+      "again": "Payer encore",
+      "receipt": {
+        "merchant": "Commerçant",
+        "amount": "Montant",
+        "date": "Date",
+        "terminal": "Terminal",
+        "ref": "Référence",
+        "balance": "Solde après",
+        "test": "TEST - paiement simulé, aucun argent réel n'a bougé"
+      }
+    },
+    "setup": {
+      "title": "Configurer Mon argent",
+      "body": "Trois étapes rapides pour une enveloppe adaptée à ta vie étudiant.",
+      "step": "Étape {{n}} sur {{total}}",
+      "budgetQ": "Quel est ton budget mensuel ?",
+      "budgetHint": "Tu pourras le changer plus tard.",
+      "incomeQ": "Quand l'argent arrive-t-il généralement ?",
+      "notSure": "Je ne sais pas",
+      "goalQ": "Créer ton premier objectif d'épargne ?",
+      "finish": "Terminer",
+      "skipGoal": "Passer pour maintenant",
+      "done": "Mon argent est prêt"
+    },
+    "settings": {
+      "balance": "Solde",
+      "hideBalance": "Masquer le solde par défaut",
+      "hideBalanceHint": "Masque le montant dans l'en-tête et Mon argent",
+      "resetDay": "Jour de reset du budget",
+      "resetDayHint": "La période mensuelle commence ce jour",
+      "incomeDay": "Jour habituel d'entrée d'argent",
+      "incomeDayHint": "Utilisé pour les prévisions et l'assistant budget",
+      "lowThreshold": "Seuil de solde bas (DT)",
+      "notifications": "Notifications argent"
+    }
+  }
+}

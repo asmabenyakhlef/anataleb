@@ -1,0 +1,422 @@
+{
+  "tabs": {
+    "home": "Accueil",
+    "rent": "Location",
+    "ai": "IA",
+    "assistant": "IA",
+    "study": "Révisions",
+    "pfe": "PFE"
+  },
+  "header": {
+    "search": "Rechercher",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "settings": "Profil et réglages"
+  },
+  "feed": {
+    "filters": {
+      "all": "Tout",
+      "food": "Repas gratuits",
+      "ride": "Trajets",
+      "general": "Général"
+    },
+    "newPosts": "Nouvelles publications ({{n}})",
+    "compose": "Nouvelle publication",
+    "emptyTitle": "Rien pour l’instant",
+    "emptyBody": "Sois le premier à publier. Ta promo te remerciera."
+  },
+  "post": {
+    "types": {
+      "food": "Repas gratuit",
+      "foodRequest": "Cherche un repas",
+      "ride": "Trajet maison",
+      "rideRequest": "Cherche un trajet",
+      "study": "Partenaire de révision"
+    },
+    "generalTags": {
+      "question": "Question",
+      "tip": "Astuce",
+      "event": "Événement",
+      "lost_found": "Objets perdus"
+    },
+    "like": "J’aime",
+    "comment": "Commenter",
+    "free": "Gratuit",
+    "contribution": "{{amount}} DT par place",
+    "seatsLeft": "Places libres : {{n}}",
+    "leaving": "départ {{time}}",
+    "needsRide": "Cherche un trajet · {{time}}",
+    "portions": "Portions : {{n}}",
+    "readyUntil": "dispo jusqu’à {{time}}",
+    "claim": {
+      "ride": "Je viens",
+      "rideRequest": "Je peux conduire",
+      "food": "Je prends",
+      "foodRequest": "Je peux partager",
+      "study": "Rejoindre"
+    },
+    "state": {
+      "joined": "Tu y es ✓",
+      "yourClaim": "C’est pour toi ✓",
+      "claimed": "Réservé",
+      "full": "Complet",
+      "taken": "Pris",
+      "done": "Terminé",
+      "expired": "Expiré",
+      "yours": "Ta publication"
+    },
+    "claimErrors": {
+      "own_post": "C’est ta propre publication.",
+      "full": "Trop tard, c’est complet.",
+      "already": "Tu y es déjà.",
+      "closed": "C’est fermé.",
+      "not_found": "Cette publication n’existe plus."
+    },
+    "claimedToast": "C’est fait ! Écris à {{name}} pour les détails.",
+    "leftToast": "Tu as libéré ta place.",
+    "savedToast": "Enregistré",
+    "unsavedToast": "Retiré des enregistrements",
+    "hiddenToast": "Publication masquée de ton fil",
+    "blockedToast": "{{name}} est bloqué",
+    "shareText": "« {{title}} » sur Ana Taleb, l’app des étudiants.",
+    "menu": {
+      "viewProfile": "Voir le profil",
+      "hide": "Masquer cette publication",
+      "block": "Bloquer {{name}}"
+    },
+    "commentsTitle": "Commentaires",
+    "commentPlaceholder": "Écris un commentaire…",
+    "noComments": "Pas encore de commentaire. Dis quelque chose de sympa.",
+    "detailTitle": "Publication",
+    "gone": "Ce contenu n’est plus disponible"
+  },
+  "safety": {
+    "ride": "Rencontrez-vous dans un lieu public, partage ton trajet avec un ami et ne paie jamais d’avance.",
+    "rent": "Visite avec un ami, rencontre d’abord dans un lieu public et n’envoie jamais d’argent avant d’avoir vu le logement."
+  },
+  "report": {
+    "title": "Signaler",
+    "reasons": {
+      "spam": "Spam",
+      "scam": "Arnaque",
+      "harassment": "Harcèlement",
+      "inappropriate": "Contenu inapproprié",
+      "unsafe": "Situation dangereuse",
+      "other": "Autre chose"
+    },
+    "note": "Dis-nous en plus (facultatif)",
+    "submit": "Envoyer le signalement",
+    "done": "Merci, notre équipe va vérifier."
+  },
+  "compose": {
+    "title": "Nouvelle publication",
+    "chooseType": "Que veux-tu partager ?",
+    "types": {
+      "food": "Repas gratuit",
+      "ride": "Trajet maison",
+      "general": "Général",
+      "housing": "Location",
+      "study": "Partenaire de révision"
+    },
+    "typeHints": {
+      "food": "Des restes à donner, ou un repas dont tu as besoin",
+      "ride": "Des places libres, ou un trajet dont tu as besoin",
+      "general": "Une question, une astuce, un événement, objets perdus",
+      "housing": "Une chambre, un lit, un appart, ou un logement recherché",
+      "study": "Trouve quelqu’un avec qui réviser"
+    },
+    "fields": {
+      "title": "Titre",
+      "body": "Détails",
+      "city": "Ville",
+      "spot": "Lieu",
+      "date": "Date",
+      "time": "Heure",
+      "photos": "Photos (4 maximum)"
+    },
+    "food": {
+      "giveaway": "Je donne",
+      "request": "J’ai besoin d’un repas",
+      "dish": "Plat",
+      "portions": "Portions",
+      "until": "Disponible jusqu’à",
+      "diet": "Étiquettes",
+      "anything": "N’importe quoi",
+      "requestTitle": "Quelqu’un a des restes à partager ?"
+    },
+    "ride": {
+      "offer": "J’ai des places",
+      "request": "Je cherche un trajet",
+      "from": "Départ",
+      "to": "Arrivée",
+      "seats": "Places libres",
+      "contribution": "Participation à l’essence par place"
+    },
+    "general": {
+      "tag": "Type de publication"
+    },
+    "housing": {
+      "rent": "Loyer (DT par mois)",
+      "budget": "Budget (DT par mois)",
+      "roommates": "Colocataires",
+      "gender": "Qui peut postuler",
+      "availableFrom": "Disponible à partir du",
+      "near": "Près de"
+    },
+    "study": {
+      "subject": "Matière",
+      "topic": "Quoi exactement ?",
+      "topicHint": "Exercices du chapitre 3, anciens examens…",
+      "place": "Où",
+      "link": "Lien Meet ou Discord",
+      "duration": "Durée",
+      "spots": "Places"
+    },
+    "errors": {
+      "title": "Donne-lui un titre (3 lettres minimum).",
+      "dish": "Qu’est-ce que tu donnes ?",
+      "future": "Choisis une heure dans le futur.",
+      "date": "Choisis une date.",
+      "sameCity": "Le départ et l’arrivée sont identiques.",
+      "rent": "Entre un montant en DT.",
+      "link": "Colle un lien qui commence par https://",
+      "invalid": "Il manque quelque chose. Vérifie le formulaire."
+    },
+    "publish": "Publier",
+    "published": "Publié ! 🎉"
+  },
+  "rent": {
+    "types": {
+      "single_room": "Chambre individuelle",
+      "shared_room": "Chambre partagée",
+      "free_bed": "Lit libre dans une chambre",
+      "whole_apartment": "Appartement entier",
+      "need_roommates": "Logement trouvé, cherche colocs",
+      "looking": "Cherche un logement"
+    },
+    "perMonth": "{{amount}} DT / mois",
+    "budget": "Budget {{amount}} DT / mois",
+    "roommates": "{{n}} colocataires",
+    "noRoommates": "Sans colocataire",
+    "upTo": "Jusqu’à {{n}}",
+    "gender": {
+      "any": "Tout le monde",
+      "female": "Filles uniquement",
+      "male": "Garçons uniquement"
+    },
+    "availableFrom": "Dès le {{date}}",
+    "near": "près de {{uni}}",
+    "amenitiesTitle": "Équipements",
+    "amenities": {
+      "wifi": "Wi-Fi",
+      "furnished": "Meublé",
+      "kitchen": "Cuisine",
+      "washing_machine": "Machine à laver",
+      "heating": "Chauffage",
+      "air_conditioning": "Climatisation",
+      "balcony": "Balcon",
+      "near_transport": "Proche des transports"
+    },
+    "bills": "Charges comprises",
+    "billsExtra": "Charges non comprises",
+    "contact": "Contacter",
+    "poster": "Publié par",
+    "offers": "Logements",
+    "lookingTab": "Recherches",
+    "savedOnly": "Enregistrés",
+    "new": "Publier une location",
+    "filtersTitle": "Filtres",
+    "city": "Ville",
+    "price": "Prix maximum",
+    "priceMax": "≤ {{amount}} DT",
+    "type": "Type",
+    "roommatesMax": "Colocataires",
+    "available": "Disponible",
+    "availableWhen": {
+      "now": "Maintenant",
+      "month": "Ce mois-ci",
+      "next": "D’ici le mois prochain"
+    },
+    "nearMine": "Près de mon université",
+    "sort": {
+      "newest": "Plus récents",
+      "price_asc": "Moins chers",
+      "price_desc": "Plus chers",
+      "available_soon": "Disponibles au plus tôt"
+    }
+  },
+  "study": {
+    "onlineNow": "En ligne",
+    "studying": "Révise {{subject}}",
+    "spotsLeft": "{{n}} places libres",
+    "duration": "{{n}} min",
+    "places": {
+      "coffee_shop": "Café",
+      "discord": "Discord",
+      "online_call": "Appel en ligne",
+      "home": "À la maison",
+      "library": "Bibliothèque",
+      "campus": "Campus"
+    },
+    "modes": {
+      "all": "Tout",
+      "online": "En ligne",
+      "in_person": "En présentiel"
+    },
+    "when": {
+      "any": "N’importe quand",
+      "today": "Aujourd’hui",
+      "week": "Cette semaine"
+    },
+    "joinTitle": "Rejoindre cette séance ?",
+    "confirmJoin": "Rejoindre",
+    "noLink": "Retrouvez-vous sur place. L’auteur t’enverra les détails.",
+    "remind": "Me le rappeler avant le début",
+    "joined": "Tu as rejoint ! 📚",
+    "joinedReminder": "Tu as rejoint ! Rappel activé ⏰",
+    "new": "Trouver un partenaire",
+    "emptyTitle": "Personne ne révise pour l’instant",
+    "emptyBody": "Lance une séance : quelqu’un de ta promo a besoin du même chapitre."
+  },
+  "pfe": {
+    "searchPlaceholder": "Titre, entreprise, technologies…",
+    "levels": {
+      "licence": "Licence",
+      "engineering": "Ingénieur",
+      "master": "Master"
+    },
+    "fields": {
+      "software": "Logiciel",
+      "data_ai": "Data et IA",
+      "networks_security": "Réseaux et sécurité",
+      "embedded_iot": "Embarqué et IoT",
+      "business_finance": "Business et finance",
+      "marketing": "Marketing",
+      "industrial": "Industrie",
+      "health": "Santé"
+    },
+    "sizes": {
+      "startup": "Startup",
+      "sme": "PME",
+      "large": "Grande entreprise"
+    },
+    "remote": {
+      "onsite": "Sur site",
+      "hybrid": "Hybride",
+      "remote": "À distance"
+    },
+    "filters": {
+      "field": "Domaine",
+      "stack": "Technologies",
+      "city": "Ville",
+      "duration": "Durée",
+      "size": "Taille de l’entreprise"
+    },
+    "months": "{{n}} mois",
+    "upToMonths": "Jusqu’à {{n}} mois",
+    "seats": "{{n}} places",
+    "stipend": "{{amount}} DT / mois",
+    "unpaid": "Non rémunéré",
+    "daysLeft": "Encore {{n}} jours",
+    "lastDay": "Dernier jour !",
+    "closed": "Clôturé",
+    "deadline": "Date limite {{date}}",
+    "savedOnly": "Enregistrés",
+    "apply": "Postuler",
+    "appliedToast": "Candidature envoyée ! Suis-la depuis l’offre.",
+    "emailCopied": "Email copié",
+    "emailHint": "Touche pour copier, maintiens pour écrire un email.",
+    "askAi": "Demander à l’IA à propos de ce PFE",
+    "askAiPrompt": "Parle-moi du PFE « {{title}} » chez {{company}}",
+    "description": "Description",
+    "missions": "Missions",
+    "requirements": "Profil recherché",
+    "supervisor": "Encadrant",
+    "contact": "Contact",
+    "howToApply": "Comment postuler",
+    "track": "Suivre ma candidature",
+    "trackHint": "Postule pour commencer le suivi : candidature, entretien, puis réponse.",
+    "markInterview": "J’ai un entretien",
+    "markAccepted": "Je suis pris 🎉",
+    "markRejected": "Non retenu",
+    "status": {
+      "draft": "Brouillon",
+      "applied": "Candidature envoyée",
+      "interview": "Entretien",
+      "accepted": "Accepté",
+      "rejected": "Refusé"
+    }
+  },
+  "ai": {
+    "title": "Ana Taleb IA",
+    "subtitle": "Connaît les trajets, repas, logements, PFE et partenaires de l’app.",
+    "mock": "Assistant de démo : fonctionne hors ligne, répond avec les données de l’app.",
+    "welcome": "Salut {{name}} ! Demande-moi un trajet, une chambre pas chère, un PFE ou un partenaire de révision.",
+    "placeholder": "Pose ta question…",
+    "suggestions": {
+      "ride": "Trouver un trajet pour rentrer",
+      "rooms": "Chambres pas chères près de ma fac",
+      "pfe": "PFE en IA à Tunis",
+      "study": "Partenaire pour réviser l’algo"
+    },
+    "thinking": "Je réfléchis…",
+    "error": "L’assistant n’a pas répondu.",
+    "offline": "Impossible de joindre l’assistant. Vérifie ta connexion et réessaie.",
+    "open": "Ouvrir",
+    "clear": "Effacer la conversation",
+    "clearTitle": "Effacer la conversation ?",
+    "voice": "Saisie vocale",
+    "voiceSoon": "La saisie vocale arrive bientôt 🎙️"
+  },
+  "messages": {
+    "title": "Messages",
+    "empty": "Pas encore de message",
+    "emptyBody": "Touche « Écrire » sur une publication pour discuter.",
+    "placeholder": "Écris un message…",
+    "about": "À propos : {{title}}",
+    "start": "Dis bonjour à {{name}} 👋",
+    "group": "Groupe de révision",
+    "noMessages": "Pas encore de message"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAll": "Tout marquer comme lu",
+    "empty": "Rien de neuf",
+    "emptyBody": "Les j’aime, commentaires, messages et mises à jour apparaissent ici.",
+    "kinds": {
+      "ride_request": "{{name}} veut une place dans ton trajet.",
+      "ride_accepted": "Ta place pour rentrer est confirmée 🚗",
+      "food_claimed": "{{name}} prend ton repas. Merci du partage 💛",
+      "food_nearby": "Repas gratuit près de toi : {{name}} a des restes.",
+      "housing_match": "Un logement correspond à ta recherche.",
+      "pfe_match": "De nouvelles offres de PFE correspondent à tes compétences.",
+      "pfe_status": "Ta candidature PFE a avancé.",
+      "study_invite": "{{name}} t’invite à réviser ce soir.",
+      "message": "{{name}} t’a envoyé un message.",
+      "wallet_topup": "Recharge reçue.",
+      "wallet_low": "Ton solde est bas.",
+      "system": "Des nouvelles d’Ana Taleb.",
+      "post_liked": "{{name}} aime ta publication.",
+      "post_commented": "{{name}} a commenté ta publication.",
+      "post_claimed": "{{name}} a rejoint ta publication.",
+      "verification_approved": "Tu es un étudiant vérifié 🎓",
+      "verification_rejected": "Vérification refusée : {{reason}}",
+      "study_reminder": "Rappel : {{subject}} à {{time}}."
+    }
+  },
+  "search": {
+    "title": "Rechercher",
+    "placeholder": "Trajets, repas, logements, PFE…",
+    "hint": "Tape au moins 2 lettres.",
+    "posts": "Publications",
+    "pfe": "Offres de PFE"
+  },
+  "student": {
+    "title": "Profil",
+    "posts": "Publications ({{n}})",
+    "empty": "Aucune publication",
+    "blockTitle": "Bloquer {{name}} ?",
+    "blockBody": "Tu ne verras plus ses publications et il ne pourra plus t’écrire.",
+    "unblocked": "Débloqué"
+  }
+}

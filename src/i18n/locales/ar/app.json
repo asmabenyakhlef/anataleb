@@ -1,0 +1,422 @@
+{
+  "tabs": {
+    "home": "الرئيسية",
+    "rent": "كراء",
+    "ai": "AI",
+    "assistant": "AI",
+    "study": "قراية",
+    "pfe": "PFE"
+  },
+  "header": {
+    "search": "لوّج",
+    "messages": "الميساجات",
+    "notifications": "الإشعارات",
+    "settings": "البروفيل والإعدادات"
+  },
+  "feed": {
+    "filters": {
+      "all": "الكل",
+      "food": "ماكلة بلاش",
+      "ride": "روحة للدار",
+      "general": "عام"
+    },
+    "newPosts": "بوستات جدد ({{n}})",
+    "compose": "بوست جديد",
+    "emptyTitle": "ما فما شي توّا",
+    "emptyBody": "كون إنت الأول اللي ينشر. صحابك يشكروك."
+  },
+  "post": {
+    "types": {
+      "food": "ماكلة بلاش",
+      "foodRequest": "يلوّج على ماكلة",
+      "ride": "روحة للدار",
+      "rideRequest": "يلوّج على كرهبة",
+      "study": "صاحب قراية"
+    },
+    "generalTags": {
+      "question": "سؤال",
+      "tip": "نصيحة",
+      "event": "حدث",
+      "lost_found": "ضاع / لقيت"
+    },
+    "like": "يعجبني",
+    "comment": "تعليق",
+    "free": "بلاش",
+    "contribution": "{{amount}} د.ت للبلاصة",
+    "seatsLeft": "بلايص فارغين: {{n}}",
+    "leaving": "خارج {{time}}",
+    "needsRide": "يلوّج على روحة · {{time}}",
+    "portions": "بورسيونات: {{n}}",
+    "readyUntil": "حاضرة حتى {{time}}",
+    "claim": {
+      "ride": "أنا معاك",
+      "rideRequest": "نجم نهزّك",
+      "food": "نهزّها أنا",
+      "foodRequest": "نجم نعطيك",
+      "study": "ندخل"
+    },
+    "state": {
+      "joined": "إنت معاهم ✓",
+      "yourClaim": "متاعك ✓",
+      "claimed": "تهزّت",
+      "full": "كاملة",
+      "taken": "تاخذت",
+      "done": "وفات",
+      "expired": "وفات وقتها",
+      "yours": "البوست متاعك"
+    },
+    "claimErrors": {
+      "own_post": "هذا البوست متاعك.",
+      "full": "فات الوقت، كملت.",
+      "already": "إنت ديجا معاهم.",
+      "closed": "هذا تسكّر.",
+      "not_found": "البوست هذا تنحّى."
+    },
+    "claimedToast": "باهي! ابعث لـ{{name}} باش تتفاهمو على التفاصيل.",
+    "leftToast": "رجّعت بلاصتك.",
+    "savedToast": "تسجّل",
+    "unsavedToast": "تنحّى من المسجّلين",
+    "hiddenToast": "البوست تخبّى من الفيد متاعك",
+    "blockedToast": "{{name}} تبلوكا",
+    "shareText": "«{{title}}» على أنا طالب، تطبيقة الطلبة.",
+    "menu": {
+      "viewProfile": "شوف البروفيل",
+      "hide": "خبّي البوست هذا",
+      "block": "بلوكي {{name}}"
+    },
+    "commentsTitle": "التعليقات",
+    "commentPlaceholder": "اكتب تعليق…",
+    "noComments": "ما فما حتى تعليق. قول حاجة باهية.",
+    "detailTitle": "البوست",
+    "gone": "هذا ما عادش موجود"
+  },
+  "safety": {
+    "ride": "تلاقاو في بلاصة عامة، قول لصاحبك وين ماشي، وما تخلّصش قبل.",
+    "rent": "زور البلاصة مع صاحبك، تلاقاو في بلاصة عامة الأول، وما تبعثش فلوس قبل ما تشوف."
+  },
+  "report": {
+    "title": "سينيالي",
+    "reasons": {
+      "spam": "سبام",
+      "scam": "تحيّل",
+      "harassment": "تحرّش",
+      "inappropriate": "محتوى موش لايق",
+      "unsafe": "حالة خطيرة",
+      "other": "حاجة أخرى"
+    },
+    "note": "زيدنا تفاصيل (اختياري)",
+    "submit": "ابعث السينيال",
+    "done": "يعيشك، الفريق باش يشوفو."
+  },
+  "compose": {
+    "title": "بوست جديد",
+    "chooseType": "شنوّة تحب تشارك؟",
+    "types": {
+      "food": "ماكلة بلاش",
+      "ride": "روحة للدار",
+      "general": "عام",
+      "housing": "كراء",
+      "study": "صاحب قراية"
+    },
+    "typeHints": {
+      "food": "ماكلة زايدة تعطيها، ولا ماكلة تحتاجها",
+      "ride": "بلايص فارغين للدار، ولا روحة تحتاجها",
+      "general": "سؤال، نصيحة، حدث، ضاع ولا لقيت",
+      "housing": "بيت، فرش، دار، ولا بلاصة تلوّج عليها",
+      "study": "لوّج على شكون يقرا معاك"
+    },
+    "fields": {
+      "title": "العنوان",
+      "body": "التفاصيل",
+      "city": "المدينة",
+      "spot": "البلاصة",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "photos": "تصاور (4 على الأكثر)"
+    },
+    "food": {
+      "giveaway": "نعطي",
+      "request": "نحتاج ماكلة",
+      "dish": "شنوّة الماكلة",
+      "portions": "البورسيونات",
+      "until": "حاضرة حتى",
+      "diet": "علامات الماكلة",
+      "anything": "أي حاجة",
+      "requestTitle": "شكون عندو ماكلة زايدة؟"
+    },
+    "ride": {
+      "offer": "عندي بلايص",
+      "request": "نحتاج روحة",
+      "from": "من",
+      "to": "لـ",
+      "seats": "البلايص الفارغين",
+      "contribution": "مساهمة في الإيسانس للبلاصة"
+    },
+    "general": {
+      "tag": "نوع البوست"
+    },
+    "housing": {
+      "rent": "الكراء (د.ت في الشهر)",
+      "budget": "الميزانية (د.ت في الشهر)",
+      "roommates": "شكون معاك في الدار",
+      "gender": "شكون ينجم يجي",
+      "availableFrom": "فارغة من",
+      "near": "قريبة من"
+    },
+    "study": {
+      "subject": "المادة",
+      "topic": "شنوّة بالضبط؟",
+      "topicHint": "تمارين الشابتر 3، امتحانات قدام…",
+      "place": "وين",
+      "link": "رابط Meet ولا Discord",
+      "duration": "قدّاش",
+      "spots": "البلايص"
+    },
+    "errors": {
+      "title": "اعطيه عنوان (3 حروف على الأقل).",
+      "dish": "شنوّة باش تعطي؟",
+      "future": "اختار وقت في المستقبل.",
+      "date": "اختار تاريخ.",
+      "sameCity": "البداية والوصول نفس المدينة.",
+      "rent": "اكتب المبلغ بالدينار.",
+      "link": "حط رابط يبدا بـ https://",
+      "invalid": "فما حاجة ناقصة. ثبّت في الفورم."
+    },
+    "publish": "انشر",
+    "published": "تنشر! 🎉"
+  },
+  "rent": {
+    "types": {
+      "single_room": "بيت وحدك",
+      "shared_room": "بيت مقسومة",
+      "free_bed": "فرش فارغ في بيت",
+      "whole_apartment": "دار كاملة",
+      "need_roommates": "لقيت دار، نلوّج على شركاء",
+      "looking": "نلوّج على بلاصة"
+    },
+    "perMonth": "{{amount}} د.ت / الشهر",
+    "budget": "ميزانية {{amount}} د.ت / الشهر",
+    "roommates": "{{n}} شركاء",
+    "noRoommates": "وحدك",
+    "upTo": "حتى {{n}}",
+    "gender": {
+      "any": "أي واحد",
+      "female": "بنات برك",
+      "male": "صغار برك"
+    },
+    "availableFrom": "من {{date}}",
+    "near": "قريبة من {{uni}}",
+    "amenitiesTitle": "الخدمات",
+    "amenities": {
+      "wifi": "ويفي",
+      "furnished": "مفروشة",
+      "kitchen": "كوجينة",
+      "washing_machine": "ماكينة صابون",
+      "heating": "تدفئة",
+      "air_conditioning": "كليماتيزور",
+      "balcony": "بالكون",
+      "near_transport": "قريبة للترانسبور"
+    },
+    "bills": "الماء والضو داخلين",
+    "billsExtra": "الماء والضو موش داخلين",
+    "contact": "اتصل",
+    "poster": "نشرها",
+    "offers": "بلايص",
+    "lookingTab": "يلوّجو",
+    "savedOnly": "المسجّلين",
+    "new": "انشر كراء",
+    "filtersTitle": "الفلاتر",
+    "city": "المدينة",
+    "price": "أقصى سوم",
+    "priceMax": "≤ {{amount}} د.ت",
+    "type": "النوع",
+    "roommatesMax": "الشركاء",
+    "available": "فارغة",
+    "availableWhen": {
+      "now": "توّا",
+      "month": "هالشهر",
+      "next": "قبل الشهر الجاي"
+    },
+    "nearMine": "قريبة من جامعتي",
+    "sort": {
+      "newest": "الأجدد",
+      "price_asc": "الأرخص",
+      "price_desc": "الأغلى",
+      "available_soon": "الأقرب للدخول"
+    }
+  },
+  "study": {
+    "onlineNow": "أونلاين توّا",
+    "studying": "يقرا {{subject}}",
+    "spotsLeft": "{{n}} بلايص فارغين",
+    "duration": "{{n}} دقيقة",
+    "places": {
+      "coffee_shop": "قهوة",
+      "discord": "Discord",
+      "online_call": "مكالمة أونلاين",
+      "home": "في الدار",
+      "library": "المكتبة",
+      "campus": "الفاك"
+    },
+    "modes": {
+      "all": "الكل",
+      "online": "أونلاين",
+      "in_person": "وجهاً لوجه"
+    },
+    "when": {
+      "any": "وقتلي تحب",
+      "today": "اليوم",
+      "week": "هالجمعة"
+    },
+    "joinTitle": "تدخل للسيانس هذي؟",
+    "confirmJoin": "ندخل",
+    "noLink": "تلاقاهم غادي. صاحب البوست يبعثلك التفاصيل.",
+    "remind": "فكّرني قبل ما تبدا",
+    "joined": "دخلت! 📚",
+    "joinedReminder": "دخلت! والتذكير محطوط ⏰",
+    "new": "لوّج على صاحب قراية",
+    "emptyTitle": "حتى واحد ما يقرا توّا",
+    "emptyBody": "ابدا سيانس: فما واحد في عامك يحتاج نفس الشابتر."
+  },
+  "pfe": {
+    "searchPlaceholder": "لوّج بالعنوان، الشركة، الستاك…",
+    "levels": {
+      "licence": "إجازة",
+      "engineering": "هندسة",
+      "master": "ماستر"
+    },
+    "fields": {
+      "software": "برمجيات",
+      "data_ai": "داتا وذكاء اصطناعي",
+      "networks_security": "شبكات وأمن",
+      "embedded_iot": "أنظمة مدمجة وIoT",
+      "business_finance": "بزنس ومالية",
+      "marketing": "ماركوتينڨ",
+      "industrial": "صناعة",
+      "health": "صحة"
+    },
+    "sizes": {
+      "startup": "ستارتاب",
+      "sme": "شركة صغيرة",
+      "large": "شركة كبيرة"
+    },
+    "remote": {
+      "onsite": "في الشركة",
+      "hybrid": "هجين",
+      "remote": "عن بعد"
+    },
+    "filters": {
+      "field": "الميدان",
+      "stack": "التكنولوجيا",
+      "city": "المدينة",
+      "duration": "المدة",
+      "size": "حجم الشركة"
+    },
+    "months": "{{n}} شهور",
+    "upToMonths": "حتى {{n}} شهور",
+    "seats": "{{n}} بلايص",
+    "stipend": "{{amount}} د.ت / الشهر",
+    "unpaid": "بلاش منحة",
+    "daysLeft": "بقاو {{n}} أيام",
+    "lastDay": "آخر نهار!",
+    "closed": "تسكّر",
+    "deadline": "آخر أجل {{date}}",
+    "savedOnly": "المسجّلين",
+    "apply": "قدّم",
+    "appliedToast": "تبعث الطلب! تبّعو من العرض.",
+    "emailCopied": "الإيميل تنسخ",
+    "emailHint": "انزل باش تنسخ، اضغط مطوّل باش تكتب إيميل.",
+    "askAi": "اسأل الـAI على الـPFE هذا",
+    "askAiPrompt": "احكيلي على الـPFE «{{title}}» في {{company}}",
+    "description": "الوصف",
+    "missions": "المهام",
+    "requirements": "الشروط",
+    "supervisor": "المؤطر",
+    "contact": "الاتصال",
+    "howToApply": "كيفاش تقدّم",
+    "track": "تبّع الطلب متاعي",
+    "trackHint": "قدّم باش تبدا تتبّع: قدّمت، مقابلة، وبعد الجواب.",
+    "markInterview": "عندي مقابلة",
+    "markAccepted": "تقبلت 🎉",
+    "markRejected": "ما تقبلتش",
+    "status": {
+      "draft": "مسودّة",
+      "applied": "قدّمت",
+      "interview": "مقابلة",
+      "accepted": "مقبول",
+      "rejected": "مرفوض"
+    }
+  },
+  "ai": {
+    "title": "أنا طالب AI",
+    "subtitle": "يعرف الروحة، الماكلة، البيوت، الـPFE وصحاب القراية في التطبيقة.",
+    "mock": "مساعد تجريبي: يخدم بلاش انترنت، يجاوب من داتا التطبيقة.",
+    "welcome": "عسلامة {{name}}! اسألني على روحة للدار، بيوت رخاص، PFE ولا صاحب قراية.",
+    "placeholder": "اسأل أي حاجة…",
+    "suggestions": {
+      "ride": "لقيلي روحة للدار",
+      "rooms": "بيوت رخاص قريب للفاك",
+      "pfe": "PFE في AI في تونس",
+      "study": "صاحب قراية للألڨوريتميك"
+    },
+    "thinking": "قاعد نخمّم…",
+    "error": "المساعد ما جاوبش.",
+    "offline": "ما نجمتش نوصل للمساعد. ثبّت في الانترنت وعاود جرّب.",
+    "open": "حلّ",
+    "clear": "فسّخ المحادثة",
+    "clearTitle": "نفسخو المحادثة؟",
+    "voice": "الصوت",
+    "voiceSoon": "الكتيبة بالصوت جاية قريب 🎙️"
+  },
+  "messages": {
+    "title": "الميساجات",
+    "empty": "ما فما حتى ميساج",
+    "emptyBody": "انزل على «ابعثلو ميساج» في بوست باش تبدا تحكي.",
+    "placeholder": "اكتب ميساج…",
+    "about": "على: {{title}}",
+    "start": "سلّم على {{name}} 👋",
+    "group": "جماعة قراية",
+    "noMessages": "ما فما حتى ميساج"
+  },
+  "notifications": {
+    "title": "الإشعارات",
+    "markAll": "علّم الكل مقروي",
+    "empty": "الدنيا هادية",
+    "emptyBody": "اللايكات، التعليقات، الميساجات والتحديثات يبانو هوني.",
+    "kinds": {
+      "ride_request": "{{name}} يحب بلاصة في الكرهبة متاعك.",
+      "ride_accepted": "بلاصتك للدار تأكّدت 🚗",
+      "food_claimed": "{{name}} باش يهز الماكلة متاعك. يعيشك 💛",
+      "food_nearby": "ماكلة بلاش قريب ليك: {{name}} عندو زايد.",
+      "housing_match": "فما بلاصة تشبه اللي تلوّج عليها.",
+      "pfe_match": "عروض PFE جدد يناسبو السكيلز متاعك.",
+      "pfe_status": "الطلب متاعك للـPFE تقدّم.",
+      "study_invite": "{{name}} يستدعيك تقراو الليلة.",
+      "message": "{{name}} بعثلك ميساج.",
+      "wallet_topup": "الفلوس وصلت.",
+      "wallet_low": "الرصيد متاعك قليل.",
+      "system": "أخبار من أنا طالب.",
+      "post_liked": "{{name}} عجبو البوست متاعك.",
+      "post_commented": "{{name}} علّق على البوست متاعك.",
+      "post_claimed": "{{name}} دخل في البوست متاعك.",
+      "verification_approved": "توّا إنت طالب مثبّت 🎓",
+      "verification_rejected": "التثبيت ترفض: {{reason}}",
+      "study_reminder": "تذكير: {{subject}} على {{time}}."
+    }
+  },
+  "search": {
+    "title": "لوّج",
+    "placeholder": "روحة، ماكلة، بيوت، PFE…",
+    "hint": "اكتب حرفين على الأقل.",
+    "posts": "البوستات",
+    "pfe": "عروض PFE"
+  },
+  "student": {
+    "title": "البروفيل",
+    "posts": "البوستات ({{n}})",
+    "empty": "ما نشر حتى شي",
+    "blockTitle": "تبلوكي {{name}}؟",
+    "blockBody": "ما عادش تشوف البوستات متاعو وما ينجمش يبعثلك.",
+    "unblocked": "البلوك تنحّى"
+  }
+}

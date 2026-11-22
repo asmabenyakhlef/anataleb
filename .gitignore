@@ -1,0 +1,53 @@
+# dependencies
+node_modules/
+
+# Expo / Metro
+.expo/
+.expo-shared/
+dist/
+web-build/
+build/
+expo-env.d.ts
+.metro-health-check*
+
+# generated native projects (Continuous Native Generation)
+android/
+ios/
+
+# logs
+*.log
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# env and secrets
+.env
+.env.*
+# templates without secrets are committed (CLAUDE.md: "Provide .env.example")
+!.env.example
+*.jks
+*.p8
+*.p12
+*.key
+*.pem
+*.mobileprovision
+*.orig.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# test / build output
+coverage/
+*.tsbuildinfo
+
+# local data from the old server prototype
+.data/
+
+# Claude Code personal settings
+.claude/settings.local.json

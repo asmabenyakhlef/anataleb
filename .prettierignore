@@ -1,0 +1,7 @@
+node_modules
+.expo
+dist
+coverage
+brand
+package-lock.json
+src/data/demo-data.json

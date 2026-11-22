@@ -1,0 +1,40 @@
+{
+  "mode": "context",
+  "message": "I missed the metro, how do I get home to Tunis this weekend?",
+  "locale": "en",
+  "history": [],
+  "context": {
+    "screen": "rides",
+    "profile": {
+      "firstName": "Amine",
+      "university": "US",
+      "faculty": "ENISO",
+      "level": "engineering",
+      "year": 3,
+      "isFinalYear": true,
+      "city": "Sousse",
+      "homeCity": "Tunis",
+      "hasCar": false,
+      "needs": ["rides", "food"],
+      "dietary": ["halal"],
+      "skills": ["React", "Python"],
+      "monthlyBudget": 320000
+    },
+    "results": [
+      {
+        "kind": "ride",
+        "id": "64f1a2b3c4d5e6f708192a3b",
+        "title": "Sousse → Tunis",
+        "subtitle": "Sahloul",
+        "facts": { "departAt": "2026-11-27T17:30:00.000Z", "seatsLeft": 2, "contribution": 0 }
+      },
+      {
+        "kind": "ride",
+        "id": "64f1a2b3c4d5e6f708192a3c",
+        "title": "Sousse → Tunis",
+        "subtitle": "Khezama",
+        "facts": { "departAt": "2026-11-28T09:00:00.000Z", "seatsLeft": 1, "contribution": 5000 }
+      }
+    ]
+  }
+}

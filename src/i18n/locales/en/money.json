@@ -1,0 +1,259 @@
+{
+  "money": {
+    "title": "My Money",
+    "settings": "Money settings",
+    "settingsSaved": "Money settings saved",
+    "balance": "Available balance",
+    "low": "Low balance",
+    "testNote": "TEST only - no real money is moved",
+    "pill": {
+      "setup": "Set up",
+      "a11y": "Balance {{amount}}",
+      "a11yHidden": "Balance hidden",
+      "hint": "Open My Money. Long press to show or hide.",
+      "show": "Show balance",
+      "hide": "Hide balance"
+    },
+    "addMoney": "Add money",
+    "addExpense": "Add expense",
+    "amount": "Amount (DT)",
+    "source": "Source",
+    "category": "Category",
+    "merchant": "Merchant",
+    "note": "Note",
+    "date": "Date",
+    "added": "Added {{amount}} TEST",
+    "expenseAdded": "Expense added: {{amount}}",
+    "budgetAlert": "{{category}} budget reached {{percent}}%",
+    "safeToday": "Safe to spend today: {{amount}}",
+    "lasts": "Money lasts {{n}} days",
+    "lastsNone": "No spending data yet",
+    "lastsUnknown": "Add transactions to forecast",
+    "sources": { "allowance": "Allowance", "parent": "Parent", "manual": "Other", "payment": "Card tap" },
+    "categories": {
+      "food": "Food",
+      "transport": "Transport",
+      "rent_bills": "Rent & bills",
+      "study": "Study",
+      "phone_internet": "Phone & internet",
+      "leisure": "Leisure",
+      "health": "Health",
+      "other": "Other"
+    },
+    "cadence": { "weekly": "Weekly", "monthly": "Monthly" },
+    "next": "Next: {{date}}",
+    "errors": {
+      "amount": "Enter a valid amount",
+      "insufficient": "Not enough balance",
+      "notEnoughSaved": "You cannot withdraw more than is saved in this goal"
+    },
+    "period": {
+      "week": "Week",
+      "month": "Month",
+      "previous": "Previous period",
+      "next": "Next period",
+      "backToNow": "Back to current period"
+    },
+    "summary": {
+      "income": "Income",
+      "expenses": "Expenses",
+      "net": "Net",
+      "same": "Same as previous period",
+      "noCompare": "No previous period",
+      "up": "Expenses up {{percent}}%",
+      "down": "Expenses down {{percent}}%"
+    },
+    "charts": {
+      "perDay": "Spending per day",
+      "perWeek": "Spending per week",
+      "average": "Daily average {{amount}}",
+      "noSpending": "No spending in this period",
+      "byCategory": "By category",
+      "spent": "spent",
+      "balance": "Balance over time",
+      "balanceSoon": "More transactions are needed for this chart",
+      "today": "Today"
+    },
+    "merchants": {
+      "title": "Top merchants",
+      "empty": "No merchants in this period",
+      "times": "{{n}} times",
+      "biggest": "Biggest expense"
+    },
+    "budget": {
+      "title": "Monthly budget",
+      "ringA11y": "Spent {{spent}} of {{limit}}",
+      "set": "Set budget",
+      "edit": "Edit budget",
+      "empty": "No monthly budget set",
+      "total": "Total budget",
+      "perCategory": "Category limits",
+      "perCategoryHint": "Leave a category empty if you do not want a limit",
+      "limitFor": "Limit for {{category}}",
+      "saved": "Budget saved",
+      "resets": "Budget period has {{n}} days left"
+    },
+    "bills": {
+      "title": "Upcoming bills",
+      "empty": "No upcoming bills",
+      "paid": "Mark paid",
+      "marked": "{{label}} marked as paid"
+    },
+    "goals": {
+      "title": "Savings goals",
+      "manage": "Manage",
+      "empty": "No savings goal yet",
+      "create": "Create goal",
+      "free": "Free to save: {{amount}}",
+      "deadline": "Deadline: {{date}}",
+      "behind": "Save {{amount}} more per week",
+      "onTrack": "{{amount}} per week is enough",
+      "nameRequired": "Give the goal a name",
+      "created": "Savings goal created",
+      "deposited": "Deposited {{amount}}",
+      "withdrawn": "Withdrew {{amount}}",
+      "name": "Goal name",
+      "namePlaceholder": "Example: new laptop",
+      "target": "Target",
+      "deadlineLabel": "Deadline",
+      "noDeadline": "No deadline",
+      "deposit": "Deposit",
+      "withdraw": "Withdraw",
+      "new": "New goal"
+    },
+    "tips": {
+      "title": "Smart insights",
+      "none": "Looking good. Keep tracking and add tips will appear naturally.",
+      "saving": "Could save {{amount}}",
+      "runs_out": {
+        "title": "Money may run low",
+        "body": "At this pace, money could run out in {{days}} days.",
+        "action": "Set a budget"
+      },
+      "rent_due": {
+        "title": "A bill is coming",
+        "body": "You have {{amount}} in bills before the end of this period.",
+        "action": "View bills"
+      },
+      "budget_over": {
+        "title": "Budget passed",
+        "body": "{{category}} spending is above your limit.",
+        "action": "Edit budget"
+      },
+      "budget_near": {
+        "title": "Near your budget",
+        "body": "{{category}} is at {{percent}}% of its limit.",
+        "action": "Edit budget"
+      },
+      "food_up": {
+        "title": "Food spending rose",
+        "body": "Food is {{percent}}% higher than earlier.",
+        "action": "Find free food"
+      },
+      "transport_rides": {
+        "title": "Use rides home",
+        "body": "You spent {{amount}} on transport recently.",
+        "action": "See rides"
+      },
+      "fuel_share": {
+        "title": "Share a ride",
+        "body": "Put your empty seats to work and save on fuel.",
+        "action": "Offer a ride"
+      },
+      "small_purchases": {
+        "title": "Small purchases add up",
+        "body": "You made several small purchases worth {{amount}}.",
+        "action": "Review expenses"
+      },
+      "study_share": {
+        "title": "Study cheaper",
+        "body": "Share notes and sessions with another student.",
+        "action": "Find a partner"
+      },
+      "goal_behind": {
+        "title": "Your goal needs attention",
+        "body": "To reach {{name}}, save {{weekly}} per week.",
+        "action": "Manage goal"
+      }
+    },
+    "askAI": "Ask the budget assistant",
+    "askAIQuestion": "How can I improve my student budget?",
+    "tx": {
+      "title": "Transactions",
+      "search": "Search transactions",
+      "filter": { "all": "All", "income": "Income", "expense": "Expenses" },
+      "empty": "No transactions in this period",
+      "noMatch": "No matching transactions",
+      "more": "Show {{n}} more",
+      "swipeHint": "Swipe left to delete or tap a transaction to edit",
+      "deleted": "Transaction deleted",
+      "undo": "Undo",
+      "edit": "Edit transaction",
+      "saved": "Transaction saved"
+    },
+    "parent": {
+      "title": "Parent view",
+      "linkedShort": "Parent linked",
+      "cta": "Link a parent",
+      "codeLabel": "PARENT INVITE CODE",
+      "codeHint": "TEST link inside this phone only",
+      "linked": "Linked parent",
+      "none": "No parent linked yet",
+      "unnamed": "Parent",
+      "active": "Active",
+      "simulate": "TEST: simulate a top-up",
+      "toppedUp": "Top-up of {{amount}} from {{name}} (TEST)",
+      "allowance": "Recurring allowance",
+      "allowanceSaved": "Recurring allowance saved",
+      "addAllowance": "Add recurring allowance"
+    },
+    "pay": {
+      "action": "Pay",
+      "title": "Simulated payment",
+      "balance": "Available: {{amount}}",
+      "where": "Choose a merchant",
+      "pickMerchant": "Choose a merchant",
+      "review": "Review payment",
+      "youPay": "You pay",
+      "after": "Balance after: {{amount}}",
+      "confirm": "Confirm TEST tap",
+      "hold": "Hold near the simulated reader",
+      "holdHint": "Terminal {{terminal}}. This is a demo tap.",
+      "paid": "TEST payment complete",
+      "again": "Pay again",
+      "receipt": {
+        "merchant": "Merchant",
+        "amount": "Amount",
+        "date": "Date",
+        "terminal": "Terminal",
+        "ref": "Reference",
+        "balance": "Balance after",
+        "test": "TEST - simulated payment, no real money moved"
+      }
+    },
+    "setup": {
+      "title": "Set up My Money",
+      "body": "Three quick steps for a wallet that makes sense for student life.",
+      "step": "Step {{n}} of {{total}}",
+      "budgetQ": "What is your monthly budget?",
+      "budgetHint": "You can change it later.",
+      "incomeQ": "When does money usually arrive?",
+      "notSure": "Not sure",
+      "goalQ": "Set a first savings goal?",
+      "finish": "Finish setup",
+      "skipGoal": "Skip for now",
+      "done": "My Money is ready"
+    },
+    "settings": {
+      "balance": "Balance",
+      "hideBalance": "Hide balance by default",
+      "hideBalanceHint": "Hides the amount in the header and on My Money",
+      "resetDay": "Budget reset day",
+      "resetDayHint": "Your monthly budget period starts on this day",
+      "incomeDay": "Usual income day",
+      "incomeDayHint": "Used for forecasts and the AI budget assistant",
+      "lowThreshold": "Low balance threshold (DT)",
+      "notifications": "Money notifications"
+    }
+  }
+}

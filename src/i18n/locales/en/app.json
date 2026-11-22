@@ -1,0 +1,422 @@
+{
+  "tabs": {
+    "home": "Home",
+    "rent": "Rent",
+    "ai": "AI",
+    "assistant": "AI",
+    "study": "Study",
+    "pfe": "PFE"
+  },
+  "header": {
+    "search": "Search",
+    "messages": "Messages",
+    "notifications": "Notifications",
+    "settings": "Profile and settings"
+  },
+  "feed": {
+    "filters": {
+      "all": "All",
+      "food": "Free food",
+      "ride": "Rides home",
+      "general": "General"
+    },
+    "newPosts": "New posts ({{n}})",
+    "compose": "New post",
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "Be the first to post. Your year will thank you."
+  },
+  "post": {
+    "types": {
+      "food": "Free food",
+      "foodRequest": "Food wanted",
+      "ride": "Ride home",
+      "rideRequest": "Ride wanted",
+      "study": "Study partner"
+    },
+    "generalTags": {
+      "question": "Question",
+      "tip": "Tip",
+      "event": "Event",
+      "lost_found": "Lost & found"
+    },
+    "like": "Like",
+    "comment": "Comment",
+    "free": "Free",
+    "contribution": "{{amount}} DT per seat",
+    "seatsLeft": "Seats left: {{n}}",
+    "leaving": "leaving {{time}}",
+    "needsRide": "Needs a ride · {{time}}",
+    "portions": "Portions: {{n}}",
+    "readyUntil": "ready until {{time}}",
+    "claim": {
+      "ride": "I’m in",
+      "rideRequest": "I can drive",
+      "food": "I’ll take it",
+      "foodRequest": "I can share",
+      "study": "Join"
+    },
+    "state": {
+      "joined": "You’re in ✓",
+      "yourClaim": "It’s yours ✓",
+      "claimed": "Claimed",
+      "full": "Full",
+      "taken": "Taken",
+      "done": "Done",
+      "expired": "Expired",
+      "yours": "Your post"
+    },
+    "claimErrors": {
+      "own_post": "That’s your own post.",
+      "full": "Too late, it’s full.",
+      "already": "You’re already in.",
+      "closed": "This one is closed.",
+      "not_found": "This post is gone."
+    },
+    "claimedToast": "Done! Message {{name}} to sort out the details.",
+    "leftToast": "You gave your place back.",
+    "savedToast": "Saved",
+    "unsavedToast": "Removed from saved",
+    "hiddenToast": "Post hidden from your feed",
+    "blockedToast": "{{name}} is blocked",
+    "shareText": "“{{title}}” on Ana Taleb, the students’ app.",
+    "menu": {
+      "viewProfile": "View profile",
+      "hide": "Hide this post",
+      "block": "Block {{name}}"
+    },
+    "commentsTitle": "Comments",
+    "commentPlaceholder": "Write a comment…",
+    "noComments": "No comments yet. Say something nice.",
+    "detailTitle": "Post",
+    "gone": "This is not available any more"
+  },
+  "safety": {
+    "ride": "Meet in public places, share your trip with a friend, and never pay in advance.",
+    "rent": "Visit with a friend, meet in public first, and never send money before seeing the place."
+  },
+  "report": {
+    "title": "Report",
+    "reasons": {
+      "spam": "Spam",
+      "scam": "Scam or fraud",
+      "harassment": "Harassment",
+      "inappropriate": "Inappropriate content",
+      "unsafe": "Unsafe situation",
+      "other": "Something else"
+    },
+    "note": "Tell us more (optional)",
+    "submit": "Send report",
+    "done": "Thanks, our team will review it."
+  },
+  "compose": {
+    "title": "New post",
+    "chooseType": "What do you want to share?",
+    "types": {
+      "food": "Free food",
+      "ride": "Ride home",
+      "general": "General",
+      "housing": "Rental",
+      "study": "Study partner"
+    },
+    "typeHints": {
+      "food": "Extra food to give, or food you need",
+      "ride": "Free seats home, or a ride you need",
+      "general": "A question, a tip, an event, lost & found",
+      "housing": "A room, a bed, a flat, or a place you look for",
+      "study": "Find someone to study with"
+    },
+    "fields": {
+      "title": "Title",
+      "body": "Details",
+      "city": "City",
+      "spot": "Place",
+      "date": "Date",
+      "time": "Time",
+      "photos": "Photos (up to 4)"
+    },
+    "food": {
+      "giveaway": "I’m giving",
+      "request": "I need food",
+      "dish": "Dish",
+      "portions": "Portions",
+      "until": "Ready until",
+      "diet": "Food tags",
+      "anything": "Anything",
+      "requestTitle": "Who has some extra food?"
+    },
+    "ride": {
+      "offer": "I have seats",
+      "request": "I need a ride",
+      "from": "From",
+      "to": "To",
+      "seats": "Free seats",
+      "contribution": "Fuel contribution per seat"
+    },
+    "general": {
+      "tag": "Kind of post"
+    },
+    "housing": {
+      "rent": "Rent (DT per month)",
+      "budget": "Budget (DT per month)",
+      "roommates": "Roommates",
+      "gender": "Who can apply",
+      "availableFrom": "Available from",
+      "near": "Close to"
+    },
+    "study": {
+      "subject": "Subject",
+      "topic": "What exactly?",
+      "topicHint": "Chapter 3 exercises, past exams…",
+      "place": "Where",
+      "link": "Meet or Discord link",
+      "duration": "How long",
+      "spots": "Spots"
+    },
+    "errors": {
+      "title": "Give it a title (3 letters at least).",
+      "dish": "What are you giving?",
+      "future": "Pick a time in the future.",
+      "date": "Pick a date.",
+      "sameCity": "Departure and destination are the same.",
+      "rent": "Enter an amount in DT.",
+      "link": "Paste a link starting with https://",
+      "invalid": "Something is missing. Check the form."
+    },
+    "publish": "Publish",
+    "published": "Published! 🎉"
+  },
+  "rent": {
+    "types": {
+      "single_room": "Single room",
+      "shared_room": "Shared room",
+      "free_bed": "Free bed in a room",
+      "whole_apartment": "Whole apartment",
+      "need_roommates": "Found a place, need roommates",
+      "looking": "Looking for a place"
+    },
+    "perMonth": "{{amount}} DT / month",
+    "budget": "Budget {{amount}} DT / month",
+    "roommates": "{{n}} roommates",
+    "noRoommates": "No roommates",
+    "upTo": "Up to {{n}}",
+    "gender": {
+      "any": "Anyone",
+      "female": "Girls only",
+      "male": "Boys only"
+    },
+    "availableFrom": "From {{date}}",
+    "near": "near {{uni}}",
+    "amenitiesTitle": "Amenities",
+    "amenities": {
+      "wifi": "Wi-Fi",
+      "furnished": "Furnished",
+      "kitchen": "Kitchen",
+      "washing_machine": "Washing machine",
+      "heating": "Heating",
+      "air_conditioning": "Air conditioning",
+      "balcony": "Balcony",
+      "near_transport": "Near transport"
+    },
+    "bills": "Bills included",
+    "billsExtra": "Bills not included",
+    "contact": "Contact",
+    "poster": "Posted by",
+    "offers": "Places",
+    "lookingTab": "Looking for",
+    "savedOnly": "Saved",
+    "new": "Post a rental",
+    "filtersTitle": "Filters",
+    "city": "City",
+    "price": "Max price",
+    "priceMax": "≤ {{amount}} DT",
+    "type": "Type",
+    "roommatesMax": "Roommates",
+    "available": "Available",
+    "availableWhen": {
+      "now": "Now",
+      "month": "This month",
+      "next": "By next month"
+    },
+    "nearMine": "Near my university",
+    "sort": {
+      "newest": "Newest",
+      "price_asc": "Cheapest",
+      "price_desc": "Most expensive",
+      "available_soon": "Available soonest"
+    }
+  },
+  "study": {
+    "onlineNow": "Online now",
+    "studying": "Studying {{subject}}",
+    "spotsLeft": "{{n}} spots left",
+    "duration": "{{n}} min",
+    "places": {
+      "coffee_shop": "Coffee shop",
+      "discord": "Discord",
+      "online_call": "Online call",
+      "home": "At home",
+      "library": "Library",
+      "campus": "Campus"
+    },
+    "modes": {
+      "all": "All",
+      "online": "Online",
+      "in_person": "In person"
+    },
+    "when": {
+      "any": "Any time",
+      "today": "Today",
+      "week": "This week"
+    },
+    "joinTitle": "Join this session?",
+    "confirmJoin": "Join",
+    "noLink": "Meet them there. The author will message you the details.",
+    "remind": "Remind me before it starts",
+    "joined": "You joined! 📚",
+    "joinedReminder": "You joined! Reminder set ⏰",
+    "new": "Find a study partner",
+    "emptyTitle": "Nobody is studying yet",
+    "emptyBody": "Start a session: someone in your year needs the same chapter."
+  },
+  "pfe": {
+    "searchPlaceholder": "Search title, company, stack…",
+    "levels": {
+      "licence": "License",
+      "engineering": "Engineering",
+      "master": "Master"
+    },
+    "fields": {
+      "software": "Software",
+      "data_ai": "Data & AI",
+      "networks_security": "Networks & security",
+      "embedded_iot": "Embedded & IoT",
+      "business_finance": "Business & finance",
+      "marketing": "Marketing",
+      "industrial": "Industrial",
+      "health": "Health"
+    },
+    "sizes": {
+      "startup": "Startup",
+      "sme": "SME",
+      "large": "Large company"
+    },
+    "remote": {
+      "onsite": "On-site",
+      "hybrid": "Hybrid",
+      "remote": "Remote"
+    },
+    "filters": {
+      "field": "Field",
+      "stack": "Tech stack",
+      "city": "City",
+      "duration": "Duration",
+      "size": "Company size"
+    },
+    "months": "{{n}} months",
+    "upToMonths": "Up to {{n}} months",
+    "seats": "{{n}} places",
+    "stipend": "{{amount}} DT / month",
+    "unpaid": "Unpaid",
+    "daysLeft": "{{n}} days left",
+    "lastDay": "Last day!",
+    "closed": "Closed",
+    "deadline": "Deadline {{date}}",
+    "savedOnly": "Saved",
+    "apply": "Apply",
+    "appliedToast": "Application sent! Track it in the offer.",
+    "emailCopied": "Email copied",
+    "emailHint": "Tap to copy, hold to write an email.",
+    "askAi": "Ask the AI about this PFE",
+    "askAiPrompt": "Tell me about the PFE “{{title}}” at {{company}}",
+    "description": "Description",
+    "missions": "Missions",
+    "requirements": "Requirements",
+    "supervisor": "Supervisor",
+    "contact": "Contact",
+    "howToApply": "How to apply",
+    "track": "Track my application",
+    "trackHint": "Apply to start tracking: applied, interview, then the answer.",
+    "markInterview": "I got an interview",
+    "markAccepted": "I’m accepted 🎉",
+    "markRejected": "Not selected",
+    "status": {
+      "draft": "Draft",
+      "applied": "Applied",
+      "interview": "Interview",
+      "accepted": "Accepted",
+      "rejected": "Rejected"
+    }
+  },
+  "ai": {
+    "title": "Ana Taleb AI",
+    "subtitle": "Knows rides, food, rooms, PFE and study partners in the app.",
+    "mock": "Demo assistant: works offline, answers from the app’s data.",
+    "welcome": "Hey {{name}}! Ask me for a ride home, cheap rooms, a PFE or a study partner.",
+    "placeholder": "Ask anything…",
+    "suggestions": {
+      "ride": "Find a ride home",
+      "rooms": "Cheap rooms near my faculty",
+      "pfe": "PFE in AI in Tunis",
+      "study": "Study partner for algorithms"
+    },
+    "thinking": "Thinking…",
+    "error": "The assistant didn’t answer.",
+    "offline": "Can’t reach the assistant. Check your connection and try again.",
+    "open": "Open",
+    "clear": "Clear conversation",
+    "clearTitle": "Clear the conversation?",
+    "voice": "Voice input",
+    "voiceSoon": "Voice input is coming soon 🎙️"
+  },
+  "messages": {
+    "title": "Messages",
+    "empty": "No messages yet",
+    "emptyBody": "Tap “Message” on a post to start a chat.",
+    "placeholder": "Write a message…",
+    "about": "About: {{title}}",
+    "start": "Say hi to {{name}} 👋",
+    "group": "Study group",
+    "noMessages": "No messages yet"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "markAll": "Mark all read",
+    "empty": "All quiet",
+    "emptyBody": "Likes, comments, messages and updates show up here.",
+    "kinds": {
+      "ride_request": "{{name}} wants a seat on your ride.",
+      "ride_accepted": "Your seat home is confirmed 🚗",
+      "food_claimed": "{{name}} is taking your food. Thanks for sharing 💛",
+      "food_nearby": "Free food near you: {{name}} has extra.",
+      "housing_match": "A place matches what you look for.",
+      "pfe_match": "New PFE offers match your skills.",
+      "pfe_status": "Your PFE application moved forward.",
+      "study_invite": "{{name}} invites you to study tonight.",
+      "message": "{{name}} sent you a message.",
+      "wallet_topup": "Top-up received.",
+      "wallet_low": "Your balance is low.",
+      "system": "News from Ana Taleb.",
+      "post_liked": "{{name}} likes your post.",
+      "post_commented": "{{name}} commented on your post.",
+      "post_claimed": "{{name}} is in on your post.",
+      "verification_approved": "You’re a verified student 🎓",
+      "verification_rejected": "Verification refused: {{reason}}",
+      "study_reminder": "Reminder: {{subject}} at {{time}}."
+    }
+  },
+  "search": {
+    "title": "Search",
+    "placeholder": "Rides, food, rooms, PFE…",
+    "hint": "Type at least 2 letters.",
+    "posts": "Posts",
+    "pfe": "PFE offers"
+  },
+  "student": {
+    "title": "Profile",
+    "posts": "Posts ({{n}})",
+    "empty": "No posts yet",
+    "blockTitle": "Block {{name}}?",
+    "blockBody": "You won’t see their posts and they can’t message you.",
+    "unblocked": "Unblocked"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "settings": {
+    "title": "Paramètres",
+    "appearance": "Apparence",
+    "language": "Langue",
+    "account": "Compte",
+    "editProfile": "Modifier le profil",
+    "changePassword": "Changer le mot de passe",
+    "notifications": "Notifications",
+    "about": "À propos",
+    "whatsNew": "Nouveautés",
+    "support": "Aide et support",
+    "demo": "Outils de démo",
+    "logoutTitle": "Se déconnecter d’Ana Taleb ?",
+    "delete": "Supprimer le compte",
+    "deleteTitle": "Supprimer ton compte ?",
+    "deleteBody": "Ton profil, tes annonces et tes messages seront effacés de ce téléphone. Impossible d’annuler.",
+    "deleteConfirm": "Supprimer définitivement",
+    "deleted": "Compte supprimé. Bslema !",
+    "profileSaved": "Profil enregistré",
+    "complete": "complet",
+    "city": "Ville",
+    "bio": "Bio",
+    "needs": "Ce dont tu as besoin",
+    "currentPassword": "Mot de passe actuel",
+    "passwordChanged": "Mot de passe changé",
+    "notificationsIntro": "Choisis ce qui te notifie. Enregistré sur ce téléphone.",
+    "notif": {
+      "nearby": "Annonces près de toi",
+      "nearbyHint": "Nouveaux trajets, repas et logements dans ta ville.",
+      "replies": "Réponses",
+      "repliesHint": "Commentaires et réactions sur tes annonces.",
+      "messages": "Messages",
+      "messagesHint": "Nouvelles discussions et réponses.",
+      "pfeDeadlines": "Dates limites PFE",
+      "pfeDeadlinesHint": "Rappels avant la clôture d’une offre.",
+      "moneyBudget": "Alertes budget",
+      "moneyBudgetHint": "Quand les dépenses atteignent 80 % ou 100 % d’un budget.",
+      "moneyLow": "Solde bas",
+      "moneyLowHint": "Quand le solde passe sous le seuil configuré.",
+      "moneyTopUp": "Argent reçu",
+      "moneyTopUpHint": "Allocations et recharges des parents."
+    },
+    "version": "Version {{version}}",
+    "checkUpdates": "Rechercher des mises à jour",
+    "upToDate": "Tu es à jour (v{{version}})"
+  },
+  "profileEdit": {
+    "bioPlaceholder": "Ingénieur en dernière année, toujours à la recherche d’un trajet pour Tunis…",
+    "bioHint": "Au moins 10 caractères.",
+    "pfeLocked": "Dernière année uniquement"
+  },
+  "support": {
+    "email": "Nous écrire",
+    "formTitle": "Écrire à l’équipe",
+    "subject": "Objet",
+    "message": "Message",
+    "messageTooShort": "Dis-nous en un peu plus (10 caractères minimum).",
+    "screenshot": "Capture d’écran",
+    "sent": "Envoyé ! On te répond bientôt.",
+    "reportProblem": "Signaler un problème",
+    "problemSubject": "Quelque chose ne marche pas",
+    "faqTitle": "Questions fréquentes",
+    "topics": {
+      "account": "Compte",
+      "verification": "Vérification",
+      "post": "Une annonce",
+      "bug": "Bug",
+      "other": "Autre"
+    },
+    "faq": {
+      "verify": {
+        "q": "Pourquoi vérifier mon statut d’étudiant ?",
+        "a": "Ana Taleb est réservée aux étudiants. Vérifier ta carte ou ton attestation garde les inconnus dehors : trajets, logements et repas restent sûrs."
+      },
+      "free": {
+        "q": "Ana Taleb est gratuite ?",
+        "a": "Oui. Trajets, partage de repas, logement, partenaires d’études et hub PFE sont gratuits pour les étudiants."
+      },
+      "safety": {
+        "q": "Comment rester en sécurité lors d’une rencontre ?",
+        "a": "Retrouve-toi dans un lieu public, partage ton trajet avec un ami et signale toute annonce suspecte. Chaque signalement est examiné."
+      },
+      "data": {
+        "q": "Où sont stockées mes données ?",
+        "a": "Dans ce prototype, tout reste sur ton téléphone. Rien n’est envoyé à un serveur."
+      },
+      "delete": {
+        "q": "Comment supprimer mon compte ?",
+        "a": "Paramètres, puis Supprimer le compte. Tes données sont effacées de ce téléphone."
+      }
+    }
+  },
+  "changelog": [
+    {
+      "version": "0.5.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Paramètres complets : profil, mot de passe, notifications",
+        "Aide et support avec FAQ et formulaire de contact",
+        "Cette page des nouveautés"
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Cinq onglets : Accueil, Logement, IA, Études, PFE",
+        "Messages, notifications et profils publics",
+        "Conseils de sécurité et signalements"
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-11-22",
+      "notes": [
+        "Création de compte par e-mail et mot de passe",
+        "Vérification étudiante par carte ou attestation",
+        "Thèmes clair, sombre et système"
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-11-22",
+      "notes": ["App 100 % mobile, fonctionne dans Expo Go", "Données de démo enregistrées sur le téléphone"]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-11-22",
+      "notes": ["Premier prototype et système de design de la marque"]
+    }
+  ]
+}
